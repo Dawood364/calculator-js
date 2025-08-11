@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif
+    
+}
+
+body{
+  background-image: url(office-implements-black-table.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+        
+
+    
+
+
+}
+
+
+.calculator{
+border: 1px solid #717377;
+padding: 30px;  
+box-shadow: 0px 3px 15px rgba(113,115,119,0.5);
+border-radius: 16px;
+
+background: rgba(34, 34, 34, 0.8);
+
+border-radius: 16px;
+box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+backdrop-filter: blur(4px);
+-webkit-backdrop-filter: blur(4px);
+border: 1px solid rgba(255, 255, 255, 0.2); 
+
+
+
+}
+
+
+.calculator input{
+color: white;
+width: 100%;
+background: transparent;
+padding: 30px;
+margin: 10px 0;
+box-shadow: 0px 3px 15px rgba(84,84,84,0.1);
+border: none;
+outline: none;
+text-align: right;
+}
+
+
+button{
+    cursor: pointer;
+width: 60px;
+height: 60px;
+margin: 10px;
+border:none;
+outline: none;
+border-radius: 25%;
+background: transparent;
+box-shadow: -8px -8px 15px rgba(255, 255, 255, 0.1);
+color: white;
+font-size: 20px;
+}
+.equalbtn{
+    background: orange;
+}
+.operator{
+    color: orange;
+}
